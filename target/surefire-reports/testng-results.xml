@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-21T14:49:14 PDT" name="Surefire suite" finished-at="2026-05-21T14:50:10 PDT" duration-ms="56674">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T14:49:14 PDT" name="Surefire test" finished-at="2026-05-21T14:50:10 PDT" duration-ms="56674">
+      <class name="com.hrm.test.pim.addEmployee.addEmployeeTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:com.hrm.test.pim.addEmployee.addEmployeeTest@59fd97a8]" started-at="2026-05-21T14:49:27 PDT" name="openBrowser" finished-at="2026-05-21T14:49:29 PDT" duration-ms="1393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="LoginData()[pri:0, instance:com.hrm.test.pim.addEmployee.addEmployeeTest@59fd97a8]" started-at="2026-05-21T14:49:29 PDT" name="LoginData" finished-at="2026-05-21T14:49:35 PDT" duration-ms="6204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginData -->
+        <test-method signature="addEmployee()[pri:0, instance:com.hrm.test.pim.addEmployee.addEmployeeTest@59fd97a8]" started-at="2026-05-21T14:49:35 PDT" name="addEmployee" finished-at="2026-05-21T14:49:49 PDT" duration-ms="13854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployee -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.hrm.test.pim.addEmployee.addEmployeeTest@59fd97a8]" started-at="2026-05-21T14:49:49 PDT" name="Logout" finished-at="2026-05-21T14:49:49 PDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.hrm.test.pim.addEmployee.addEmployeeTest@59fd97a8]" started-at="2026-05-21T14:49:49 PDT" name="closeBrowser" finished-at="2026-05-21T14:49:49 PDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.hrm.test.pim.addEmployee.addEmployeeTest -->
+      <class name="employeeTest">
+        <test-method signature="createEmployee()[pri:0, instance:employeeTest@f5ac9e4]" started-at="2026-05-21T14:49:49 PDT" name="createEmployee" finished-at="2026-05-21T14:50:10 PDT" duration-ms="21716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createEmployee -->
+      </class> <!-- employeeTest -->
+      <class name="com.hrm.test.login.AdminLoginTestxmlTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:com.hrm.test.login.AdminLoginTestxmlTest@795cd85e]" started-at="2026-05-21T14:49:21 PDT" name="openBrowser" finished-at="2026-05-21T14:49:23 PDT" duration-ms="1321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="LoginData()[pri:0, instance:com.hrm.test.login.AdminLoginTestxmlTest@795cd85e]" started-at="2026-05-21T14:49:23 PDT" name="LoginData" finished-at="2026-05-21T14:49:27 PDT" duration-ms="4370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginData -->
+        <test-method signature="test()[pri:0, instance:com.hrm.test.login.AdminLoginTestxmlTest@795cd85e]" started-at="2026-05-21T14:49:27 PDT" name="test" finished-at="2026-05-21T14:49:27 PDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.hrm.test.login.AdminLoginTestxmlTest@795cd85e]" started-at="2026-05-21T14:49:27 PDT" name="Logout" finished-at="2026-05-21T14:49:27 PDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.hrm.test.login.AdminLoginTestxmlTest@795cd85e]" started-at="2026-05-21T14:49:27 PDT" name="closeBrowser" finished-at="2026-05-21T14:49:27 PDT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.hrm.test.login.AdminLoginTestxmlTest -->
+      <class name="com.hrm.test.login.AdminLoginTest">
+        <test-method is-config="true" signature="ConnectToDB()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:49:14 PDT" name="ConnectToDB" finished-at="2026-05-21T14:49:14 PDT" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConnectToDB -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:49:14 PDT" name="openBrowser" finished-at="2026-05-21T14:49:16 PDT" duration-ms="2832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="LoginData()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:49:16 PDT" name="LoginData" finished-at="2026-05-21T14:49:21 PDT" duration-ms="4913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginData -->
+        <test-method signature="loginWithValidCredentials()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:49:21 PDT" name="loginWithValidCredentials" finished-at="2026-05-21T14:49:21 PDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValidCredentials -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:49:21 PDT" name="Logout" finished-at="2026-05-21T14:49:21 PDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:49:21 PDT" name="closeBrowser" finished-at="2026-05-21T14:49:21 PDT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="CloseDB()[pri:0, instance:com.hrm.test.login.AdminLoginTest@6973b51b]" started-at="2026-05-21T14:50:10 PDT" name="CloseDB" finished-at="2026-05-21T14:50:10 PDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseDB -->
+      </class> <!-- com.hrm.test.login.AdminLoginTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
